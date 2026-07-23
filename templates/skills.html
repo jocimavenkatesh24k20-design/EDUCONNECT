@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Learning - EduConnect</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+
+<nav>
+    <h2>EduConnect</h2>
+
+    <ul>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('dashboard') }}">Dashboard</a></li>
+        <li><a href="{{ url_for('materials') }}">Study Materials</a></li>
+        <li><a href="{{ url_for('quiz') }}">AI Quiz</a></li>
+        <li><a href="{{ url_for('login') }}">Logout</a></li>
+    </ul>
+</nav>
+
+<!-- Skill Learning Section -->
+
+<div class="skills">
+
+    <h1>🚀 Skill Learning</h1>
+    <p>Select a skill and start learning today.</p>
+
+    <div class="skill-container">
+
+        <div class="skill-card">
+            <h2>💻 Web Development</h2>
+            <p>Learn HTML, CSS, JavaScript and responsive web design.</p>
+            <button>Start Learning</button>
+        </div>
+
+        <div class="skill-card">
+            <h2>🐍 Python Programming</h2>
+            <p>Master Python programming from basics to advanced concepts.</p>
+            <button>Start Learning</button>
+        </div>
+
+        <div class="skill-card">
+            <h2>📊 Data Analytics</h2>
+            <p>Learn Excel, SQL, Power BI and data visualization.</p>
+            <button>Start Learning</button>
+        </div>
+
+        <div class="skill-card">
+            <h2>🤖 Artificial Intelligence</h2>
+            <p>Explore Machine Learning, Deep Learning and Generative AI.</p>
+            <button>Start Learning</button>
+        </div>
+
+        <div class="skill-card">
+            <h2>🎤 Communication Skills</h2>
+            <p>Improve public speaking, interviews and presentations.</p>
+            <button>Start Learning</button>
+        </div>
+
+        <div class="skill-card">
+            <h2>🧩 Problem Solving</h2>
+            <p>Practice logical thinking and coding interview questions.</p>
+            <button>Start Learning</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

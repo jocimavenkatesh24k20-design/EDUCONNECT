@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Materials - EduConnect</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- Navigation -->
+
+<nav>
+    <h2>EduConnect</h2>
+
+    <ul>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('dashboard') }}">Dashboard</a></li>
+        <li><a href="{{ url_for('skills') }}">Skill Learning</a></li>
+        <li><a href="{{ url_for('quiz') }}">AI Quiz</a></li>
+        <li><a href="{{ url_for('login') }}">Logout</a></li>
+    </ul>
+</nav>
+
+<div class="materials">
+
+    <h1>📚 Study Materials</h1>
+    <p>Select a subject to start learning.</p>
+
+    <div class="material-container">
+
+        <div class="material-card">
+            <h2>Python</h2>
+            <p>Learn Python basics, functions, loops, and OOP concepts.</p>
+            <button>View Notes</button>
+        </div>
+
+        <div class="material-card">
+            <h2>HTML</h2>
+            <p>Understand web page structure and semantic HTML elements.</p>
+            <button>View Notes</button>
+        </div>
+
+        <div class="material-card">
+            <h2>CSS</h2>
+            <p>Learn styling, layouts, Flexbox, Grid, and responsive design.</p>
+            <button>View Notes</button>
+        </div>
+
+        <div class="material-card">
+            <h2>JavaScript</h2>
+            <p>Explore variables, functions, DOM manipulation, and events.</p>
+            <button>View Notes</button>
+        </div>
+
+        <div class="material-card">
+            <h2>Data Structures</h2>
+            <p>Study arrays, linked lists, stacks, queues, trees, and graphs.</p>
+            <button>View Notes</button>
+        </div>
+
+        <div class="material-card">
+            <h2>Database Management</h2>
+            <p>Learn SQL, database design, normalization, and queries.</p>
+            <button>View Notes</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

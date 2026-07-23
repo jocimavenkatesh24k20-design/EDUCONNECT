@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Quiz Generator - EduConnect</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- Navigation -->
+
+<nav>
+    <h2>EduConnect</h2>
+
+    <ul>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('dashboard') }}">Dashboard</a></li>
+        <li><a href="{{ url_for('materials') }}">Study Materials</a></li>
+        <li><a href="{{ url_for('skills') }}">Skill Learning</a></li>
+        <li><a href="{{ url_for('login') }}">Logout</a></li>
+    </ul>
+</nav>
+
+<!-- AI Quiz Section -->
+
+<div class="quiz">
+
+    <h1>🤖 AI Quiz Generator</h1>
+
+    <p>Generate quizzes instantly using Artificial Intelligence.</p>
+
+    <div class="quiz-box">
+
+        <form>
+
+            <label>Select Subject</label>
+
+            <select>
+                <option>Python</option>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+                <option>Data Structures</option>
+                <option>Database Management</option>
+            </select>
+
+            <label>Difficulty Level</label>
+
+            <select>
+                <option>Easy</option>
+                <option>Medium</option>
+                <option>Hard</option>
+            </select>
+
+            <label>Number of Questions</label>
+
+            <input type="number" value="10">
+
+            <label>OR Upload Notes</label>
+
+            <input type="file">
+
+            <button type="submit">
+                Generate Quiz
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

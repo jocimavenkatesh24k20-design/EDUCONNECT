@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - EduConnect</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- Navigation -->
+
+<nav>
+    <h2>EduConnect</h2>
+
+    <ul>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('materials') }}">Study Materials</a></li>
+        <li><a href="{{ url_for('skills') }}">Skill Learning</a></li>
+        <li><a href="{{ url_for('quiz') }}">AI Quiz</a></li>
+        <li><a href="{{ url_for('login') }}">Logout</a></li>
+    </ul>
+</nav>
+
+<!-- Dashboard -->
+
+<div class="dashboard">
+
+    <h1>Welcome to EduConnect 👋</h1>
+
+    <p>Continue your learning journey using the features below.</p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h2>📚 Study Materials</h2>
+            <p>Access notes, PDFs and learning resources.</p>
+
+            <a href="{{ url_for('materials') }}">
+                <button>Open</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Skill Learning</h2>
+            <p>Improve your technical and soft skills.</p>
+
+            <a href="{{ url_for('skills') }}">
+                <button>Start Learning</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>🤖 AI Quiz</h2>
+            <p>Generate quizzes instantly using AI.</p>
+
+            <a href="{{ url_for('quiz') }}">
+                <button>Generate</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>📈 My Progress</h2>
+            <p>View quiz scores and learning progress.</p>
+
+            <a href="{{ url_for('progress') }}">
+                <button>View</button>
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+

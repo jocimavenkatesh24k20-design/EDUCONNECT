@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConnect</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>EduConnect</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Study Materials</a></li>
+            <li><a href="#">Skill Learning</a></li>
+            <li><a href="#">AI Quiz</a></li>
+            <li><a href="/login">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Smart Learning Starts Here</h1>
+
+        <p>
+            Learn, Practice and Improve your skills with AI-powered quizzes,
+            study materials and interactive learning.
+        </p>
+
+        <a href="{{ url_for('dashboard') }}">
+        <button>Get Started</button>
+        </a>
+
+    </section>
+
+</body>
+</html>

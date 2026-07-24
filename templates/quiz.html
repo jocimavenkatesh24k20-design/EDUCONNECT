@@ -33,22 +33,22 @@
 
     <div class="quiz-box">
 
-        <form>
+        <form action="/generate_quiz" method="POST">
 
             <label>Select Subject</label>
 
-            <select>
+            <select Name ="subject">
                 <option>Python</option>
                 <option>HTML</option>
                 <option>CSS</option>
-                <option>JavaScript</option>
+                <option>Java</option>
                 <option>Data Structures</option>
                 <option>Database Management</option>
             </select>
 
             <label>Difficulty Level</label>
 
-            <select>
+            <select Name = "difficulty">
                 <option>Easy</option>
                 <option>Medium</option>
                 <option>Hard</option>
@@ -56,7 +56,7 @@
 
             <label>Number of Questions</label>
 
-            <input type="number" value="10">
+            <input type="number" name="number" value="10">  
 
             <label>OR Upload Notes</label>
 

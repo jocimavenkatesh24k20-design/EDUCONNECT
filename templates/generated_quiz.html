@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generated Quiz</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <h2>EduConnect</h2>
+</nav>
+
+
+<div class="dashboard">
+
+<h1>🤖 Generated Quiz</h1>
+
+{% for question in questions %}
+
+<div class="card">
+
+<h3>{{ question }}</h3>
+
+<input type="radio" name="answer"> Option A <br>
+<input type="radio" name="answer"> Option B <br>
+<input type="radio" name="answer"> Option C <br>
+<input type="radio" name="answer"> Option D <br>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+</html>
